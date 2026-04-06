@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #0f2027, #2c5364);
+    color: white;
+}
+
+/* Title */
+h1 {
+    font-size: 42px;
+    margin-top: 40px;
+    font-weight: 600;
+     letter-spacing: 1px;
+}
+
+/* Subtitle */
+p {
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* Status */
+#status {
+    font-size: 28px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Eye value */
+#earValue {
+    font-size: 18px;
+    margin-top: 10px;
+    opacity: 0.9;
+}
+
+/* Video + Canvas */
+.video-container {
+    position: relative;
+    display: inline-block;
+    margin-top: 30px;
+}
+
+video, canvas {
+    width: 420px;
+    border-radius: 12px;
+}
+
+/* Overlay canvas */
+canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Buttons */
+button {
+    margin: 15px;
+    padding: 12px 30px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    background: #1ecbe1;
+    color: black;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #17a9bd;
+}
+
+/* Layout spacing */
+.container {
+    margin-top: 20px;
+}
+@media (max-width: 768px) {
+    video, canvas {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    button {
+        width: 80%;
+    }
+}
